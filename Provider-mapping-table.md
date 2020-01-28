@@ -1,5 +1,5 @@
-| 한글이름       | 영문이름                                | Concept ID | Concept Name                         | Vocabulary         | Domain   | Standard |
-|------------|-------------------------------------|------------|--------------------------------------|--------------------|----------|----------|
+| 한글이름  | 영문이름     | Concept ID| Concept Name| Vocabulary| Domain| Standard |
+|---------|------------|-----------|--------------------------------------|----------|----------|----|
 | 가정의학과      | Family Medicine                     | 38003851   | Family Medicine                      | NUCC               | Provider | S        |
 | 내과         | Internal Medicine                   | 38004456   | Internal Medicine                    | Medicare Specialty | Provider | S        |
 | 소화기내과      | Gastroenterology                    | 38004455   | Gastroenterology                     | Medicare Specialty | Provider | S        |
