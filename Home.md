@@ -1,4 +1,3 @@
-Welcome to the ThemisKorea wiki!
+# THEMIS-Korea 위키 페이지입니다.
 
-
-Provider mapping table
+* [Provider mapping table](https://github.com/ohdsi-korea/ThemisKorea/wiki/Provider-mapping-table)
