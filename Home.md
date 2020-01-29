@@ -2,7 +2,7 @@
 
 ## ETL Suggestion
 
-* [Provider table](https://github.com/ohdsi-korea/ThemisKorea/wiki/Provider-mapping-table)
+* [Provider table](https://github.com/ohdsi-korea/ThemisKorea/wiki/Suggestion-for-the-PROVIDER-table)
 
 ## Mapping Table
 
