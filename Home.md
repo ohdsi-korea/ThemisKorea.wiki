@@ -8,12 +8,12 @@
 * OBSERVATION_PERIOD
 * [VISIT_OCCURRENCE](https://github.com/ohdsi-korea/ThemisKorea/wiki/VISIT_OCCURRENCE)
 * VISIT_DETAIL
-* CONDITION_OCCURRENCE
+* [CONDITION_OCCURRENCE](https://github.com/ohdsi-korea/ThemisKorea/wiki/CONDITION_OCCURRENCE)
 * DEATH
-* DRUG_EXPOSURE
-* PROCEDURE_OCCURRENCE
+* [DRUG_EXPOSURE](https://github.com/ohdsi-korea/ThemisKorea/wiki/DRUG_EXPOSURE)
+* [PROCEDURE_OCCURRENCE](https://github.com/ohdsi-korea/ThemisKorea/wiki/PROCEDURE_OCCURRENCE)
 * DEVICE_EXPOSURE
-* MEASUREMENT
+* [MEASUREMENT](https://github.com/ohdsi-korea/ThemisKorea/wiki/MEASUREMENT)
 * NOTE
 * NOTE_NLP
 * SURVEY_CONDUCT
