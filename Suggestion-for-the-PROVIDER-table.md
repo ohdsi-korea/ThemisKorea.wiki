@@ -8,7 +8,8 @@ PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id �
 
 1. 매핑시 domain이 ‘provider’이며, standard vocabulary로 mapping 한다
 2. Vocabulary 중 'Medicare Specialty’에 우선적으로 매핑하고, 없을 시 ’NUCC’ 를 찾아본다.
-3. 두 개의 specialty가 결합된 과의 경우 (예, 혈관이식외과) 임의의 1개의 과를 선정하여 mapping 한다. (예, 혈관이식외과 -> transplant surgery)
+3. 두 개의 specialty가 결합된 과로 결합된 concept ID 있는 경우 (예, Hematology/Oncology) 그대로 매핑하고, 결합된 concept이 존재하지 않는 경우 임의의 1개의 과를 선정하여 mapping 한다. (예, 혈관이식외과 -> transplant surgery)
+4. 매핑 시 ancestor/descendant 관계를 확인하여 가급적 relationship이 잘 구현되어 있는 concept을 선정한다.
 
 
 | 한글이름  | 영문이름     | Concept ID| Concept Name| Vocabulary|
