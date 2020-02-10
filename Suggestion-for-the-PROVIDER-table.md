@@ -20,6 +20,8 @@ PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id �
 | 내분비내과      | Endocrinology                       | 38004485   | Endocrinology                        | Medicare Specialty | Provider |
 | 신장내과       | Nephrology                          | 38004479   | Nephrology                           | Medicare Specialty | Provider |
 | 혈액종양내과     | Hematology & medical oncology       | 38004502   | Hematology/Oncology                  | Medicare Specialty | Provider |
+|종양내과 | Medical oncology | 38004507 | Medical Oncology| Medicare Specialty | Provider |
+|혈액내과 | Clinical hematology | 38004501 | Hematology| Medicare Specialty | Provider |
 | 알레르기내과     | Allergy and Clinical Immunology     | 38004448   | Allergy/Immunology                   | Medicare Specialty | Provider |
 | 류마티스내과     | Rheumatology                        | 38004491   | Rheumatology                         | Medicare Specialty | Provider |
 | 감염내과       | Infectious Disease                  | 38004484   | Infectious Disease                   | Medicare Specialty | Provider |
@@ -43,4 +45,9 @@ PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id �
 | 핵의학과       | Nuclear Medicine                    | 38004476   | Nuclear Medicine                     | Medicare Specialty | Provider |
 | 흉부외과       | Thoracic and Cardiovascular Surgery | 38004473   | Thoracic Surgery                     | Medicare Specialty | Provider |
 | 소아청소년과     | Pediatrics                          | 38004477   | Pediatric Medicine                   | Medicare Specialty | Provider |
+|예방의학과 | Preventive medicine | 38004503 | Preventive Medicine| Medicare Specialty | Provider |
+|완화의학과 | Palliative medicine | 45756777| Hospice and Palliative Medicine| ABMS | Provider |
+|직업환경의학과 | Occupational and Environmental medicine | 38003974 | Preventive Medicine/Occupational Environmental Medicine| NUCC| Provider |
+|임상약리과 | Clinical pharmacology and Therapeutics | 38004025 | Clinical pharmacology| NUCC| Provider |
+|치과 | Dental medicine specialties | 903277 | Dentistry| Medicare Specialty | Provider |
 | 외과         | General Surgery                     | 38004447   | General Surgery                      | Medicare Specialty | Provider |
