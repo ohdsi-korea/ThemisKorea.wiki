@@ -6,7 +6,7 @@
 
 * [PERSON](https://github.com/ohdsi-korea/ThemisKorea/wiki/PERSON)
 * OBSERVATION_PERIOD
-* VISIT_OCCURRENCE
+* [VISIT_OCCURRENCE](https://github.com/ohdsi-korea/ThemisKorea/wiki/VISIT_OCCURRENCE)
 * VISIT_DETAIL
 * CONDITION_OCCURRENCE
 * DEATH
