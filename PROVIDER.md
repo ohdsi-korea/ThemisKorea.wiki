@@ -1,3 +1,20 @@
+| 필드명                      | R/O | Type         | 필드정의                        |
+|-----------------------------|-----|--------------|---------------------------------|
+| 🔑provider_id                | R   | Integer      | 일련번호                        |
+| provider_name               | O   | varchar(255) |  null                           |
+| npi                         | O   | varchar(20)  |  null                           |
+| dea                         | O   | varchar(20)  |  null                           |
+| specialty_concept_id        | R   | Integer      | 하기 specialty_concept_id 참고  |
+| care_site_id                | O   | Integer      | CARE_SITE table 외래키          |
+| year_of_birth               | O   | Integer      |  null                           |
+| gender_concept_id           | R   | Integer      |  8507: MALE,       8532: FEMALE |
+| provider_source_value       | O   | varchar(50)  |  provider_id와 동일하게입력     |
+| specialty_source_value      | O   | varchar(50)  |  진료과 원내코드                |
+| specialty_source_concept_id | R   | integer      |  default '0'                    |
+| gender_source_value         | O   | varchar(50)  |  null                           |
+| gender_source_concept_id    | R   | integer      |  default '0'                    |
+
+
 PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id 를 작성해주시기 바랍니다.
 
 1. 가급적 하기에 권고하는 concept ID 를 specialty_concept_id 로써 사용하시기 바랍니다
