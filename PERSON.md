@@ -8,7 +8,7 @@
 | birth_datetime              | O   | datetime    |  원내에서 태어난 환자의 출생일시                         |
 | race_concept_id             | R   | integer     |  - 38003585 : Korean   (내국인)      - 8552 : 0 (외국인) |
 | ethnicity_concept_id        | R   | integer     | default 0                                                |
-| location_id                 | O   | integer     |  LOCATION table 외래키                                   |
+| location_id                 | O   | integer     |  LOCATION table 외래키. [Location mapping table](https://github.com/ohdsi-korea/ThemisKorea/blob/master/location/location_v6.csv)참고|
 | provider_id                 | O   | integer     |  null                                                    |
 | care_site_id                | O   | integer     |  CARE_SITE table 외래키                                  |
 | person_source_value         | O   | varchar(50) | EMR 환자번호 해쉬 혹은 가상의 person_id                  |
