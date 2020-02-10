@@ -24,7 +24,7 @@
 **[Standardized Health System Data Tables](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Health-System-Data-Tables)**
 * LOCATION
 * LOCATION_HISTORY
-* CARE_SITE
+* [CARE_SITE](https://github.com/ohdsi-korea/ThemisKorea/wiki/CARE_SITE)
 * [PROVIDER](https://github.com/ohdsi-korea/ThemisKorea/wiki/Suggestion-for-the-PROVIDER-table)
 
 ## Mapping Table
