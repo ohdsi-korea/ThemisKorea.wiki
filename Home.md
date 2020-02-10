@@ -4,7 +4,7 @@
 
 **[Standardized Clinical Data Tables](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Clinical-Data-Tables)**
 
-* [PERSON](https://github.com/OHDSI/ohdsi-korea/ThemisKorea/wiki/PERSON)
+* [PERSON](https://github.com/ohdsi-korea/ThemisKorea/wiki/PERSON)
 * OBSERVATION_PERIOD
 * VISIT_OCCURRENCE
 * VISIT_DETAIL
