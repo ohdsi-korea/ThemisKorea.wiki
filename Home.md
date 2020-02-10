@@ -1,8 +1,31 @@
 # THEMIS-Korea
 
-## ETL Suggestion
+## ETL Suggestion for OMOP Common Data Model v5.3
 
-* [Provider table](https://github.com/ohdsi-korea/ThemisKorea/wiki/Suggestion-for-the-PROVIDER-table)
+**[Standardized Clinical Data Tables](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Clinical-Data-Tables)**
+
+* [PERSON](https://github.com/OHDSI/ohdsi-korea/ThemisKorea/wiki/PERSON)
+* OBSERVATION_PERIOD
+* VISIT_OCCURRENCE
+* VISIT_DETAIL
+* CONDITION_OCCURRENCE
+* DEATH
+* DRUG_EXPOSURE
+* PROCEDURE_OCCURRENCE
+* DEVICE_EXPOSURE
+* MEASUREMENT
+* NOTE
+* NOTE_NLP
+* SURVEY_CONDUCT
+* OBSERVATION
+* SPECIMEN
+* FACT_RELATIONSHIP
+
+**[Standardized Health System Data Tables](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Health-System-Data-Tables)**
+* LOCATION
+* LOCATION_HISTORY
+* CARE_SITE
+* [PROVIDER](https://github.com/ohdsi-korea/ThemisKorea/wiki/Suggestion-for-the-PROVIDER-table)
 
 ## Mapping Table
 
