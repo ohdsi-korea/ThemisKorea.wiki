@@ -4,7 +4,7 @@ PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id �
 2. 하기 리스트에 없는 분과 매핑시, 가급적 상위개념 (예를들어, 입원전담내과라면 일반 내과(internal medicine)에 준하여 매핑을 우선적으로 사용)으로 매핑하시기 바랍니다. 
 3. 하기 리스트에 없는 분과에 대해 매핑을 추가하고 싶으시다면 [THEMIS-Korea issue](https://github.com/ohdsi-korea/Themiskorea/issues)에 먼저 원하는 분과와 concept ID를 제시해주시기 바랍니다. 
 
-하기의 리스트는 다음의 원칙에 따라 분당서울대병원 선생님들의 도움으로 만들어졌습니다.
+하기의 리스트는 다음의 원칙에 따라 분당서울대/ 가톨릭대 병원 선생님들의 도움으로 만들어졌습니다.
 
 1. 매핑시 domain이 ‘provider’이며, standard vocabulary로 mapping 한다
 2. Vocabulary 중 'Medicare Specialty’에 우선적으로 매핑하고, 없을 시 ’NUCC’ 를 찾아본다.
@@ -50,4 +50,13 @@ PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id �
 |직업환경의학과 | Occupational and Environmental medicine | 38003974 | Preventive Medicine/Occupational Environmental Medicine| NUCC| Provider |
 |임상약리과 | Clinical pharmacology and Therapeutics | 38004025 | Clinical pharmacology| NUCC| Provider |
 |치과 | Dental medicine specialties | 903277 | Dentistry| Medicare Specialty | Provider |
-| 외과         | General Surgery                     | 38004447   | General Surgery                      | Medicare Specialty | Provider |
+| 외과         | General Surgery    | 38004447   | General Surgery | Medicare Specialty | Provider |
+|대장항문외과 | Colorectal surgery | 38004471 | Colorectal Surgery| Medicare Specialty | Provider |
+|소아외과 | Pediatric surgery | 45756819 | Pediatric Surgery| ABMS | Provider |
+|이식외과 | Transplant surgery | 38003827| Transplant Surgery | NUCC | Provider |
+|심혈관외과 | Cardiac Surgery | 38004497| Cardiac Surgery | Medicare Specialty | Provider |
+|흉부외과 | Thoracic Surgery | 38004473| Thoracic Surgery | Medicare Specialty | Provider |
+|위장관외과 | Stomach surgery | 44777669| Upper gastrointestinal surgery | HES Specialty | Provider |
+|유방외과 | Breast surgery | 44777667| Breast surgery (includes suspected neoplasms, cysts etc, does not include cosmetic surgery) | HES Specialty | Provider |
+|간담췌외과 | Pancreatobiliary surgery | 44777668 | Hepatobiliary & pancreatic surgery (includes liver surgery but excludes liver transplantation see transplantation surgery) | HES Specialty | Provider |
+|외상외과 | Trauma Surgery | 38004016 | Trauma Surgery| NUCC | Provider |
