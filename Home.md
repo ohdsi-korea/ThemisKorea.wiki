@@ -25,7 +25,7 @@
 * LOCATION
 * LOCATION_HISTORY
 * [CARE_SITE](https://github.com/ohdsi-korea/ThemisKorea/wiki/CARE_SITE)
-* [PROVIDER](https://github.com/ohdsi-korea/ThemisKorea/wiki/Suggestion-for-the-PROVIDER-table)
+* [PROVIDER](https://github.com/ohdsi-korea/ThemisKorea/wiki/PROVIDER)
 
 ## Mapping Table
 
