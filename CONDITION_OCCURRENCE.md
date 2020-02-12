@@ -13,5 +13,5 @@
 | visit_occurrence_id           | O   | integer     |  VISIT_OCCURRENCE table에<br>  대한 외래키                                               |
 | condition_status_concept_id   | R   | integer     | - 확진 유 : 4230359 (Final diagnosis)<br>    - 확진 무 : 4033240 (Preliminary diagnosis) |
 | condition_source_value        | O   | varchar(50) |  KCD code                                                                                |
-| condition_source_concept_id   | R   | integer     |  ICD10 코드에 대한 OMOP<br>  concept_id                                                  |
+| condition_source_concept_id   | R   | integer     |  KCD7 코드에 대한 OMOP<br>  concept_id                                                  |
 | condition_status_source_value | O   | varchar(50) |  확진여부 Y/N으로 표기                                                                   
