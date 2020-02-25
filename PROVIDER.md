@@ -18,7 +18,7 @@
 PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id 를 작성해주시기 바랍니다.
 
 1. 가급적 하기에 권고하는 concept ID 를 specialty_concept_id 로써 사용하시기 바랍니다
-2. 하기 리스트에 없는 분과 매핑시, 가급적 상위개념 (예를들어, 입원전담내과라면 일반 내과(internal medicine)에 준하여 매핑을 우선적으로 사용)으로 매핑하시기 바랍니다. 
+2. 하기 리스트에 없는 분과 매핑시, 가급적 상위개념 (예를들어, 입원전담내과라면 일반 내과(internal medicine)에 준하여 매핑을 우선적으로 사용)으로 매핑하시기 바랍니다 (의사인 경우 최상위 concept ID는 32577, Physician)
 3. 하기 리스트에 없는 분과에 대해 매핑을 추가하고 싶으시다면 [THEMIS-Korea issue](https://github.com/ohdsi-korea/Themiskorea/issues)에 먼저 원하는 분과와 concept ID를 제시해주시기 바랍니다. 
 
 하기의 리스트는 다음의 원칙에 따라 분당서울대/ 가톨릭대 병원 선생님들의 도움으로 만들어졌습니다.
@@ -31,6 +31,7 @@ PROVIDER table 작성시 하기의 원칙을 준수하여 specialty_concept_id �
 
 | 한글이름  | 영문이름     | Concept ID| Concept Name| Vocabulary|
 |----------------|------------|-----------|-----------------------|----------|
+| 의사      | Physician | 32577   | Physician  | Provider               |
 | 가정의학과      | Family Medicine                     | 38003851   | Family Medicine                      | NUCC               |
 | 내과         | Internal Medicine                   | 38004456   | Internal Medicine                    | Medicare Specialty |
 | 소화기내과      | Gastroenterology                    | 38004455   | Gastroenterology                     | Medicare Specialty |
