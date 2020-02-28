@@ -23,4 +23,4 @@
 | lot_number                   | O   | varchar(50)          |  제조회사코드                                                                                                                                              |
 | provider_id                  | O   | integer              | provider table 외래키(처방에 서명한 의료진)                                                                                                                |
 | visit_occurrence_id          | O   | integer              |  VISIT_OCCURRENCE 외래키                                                                                                                                   |
-| drug_source_concept_id       | R   | Integer              | defualt '0'                                                                                                                                                |
+| drug_source_concept_id       | R   | Integer              | EDI 사용시 EDI 코드에 대한 OMOP concept_id|
